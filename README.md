@@ -2,6 +2,10 @@
 
 A simple and clean blog card built as part of a [GreatFrontEnd](https://www.greatfrontend.com/projects) challenge.
 
+## Live Demo
+
+[View Page](https://blog-card-gfe.netlify.app/)
+
 ## Overview
 
 This project focuses on recreating a blog card featuring editorial content, including an article cover image, a content category tag, a title, a brief description, and a call-to-action (CTA) link.
